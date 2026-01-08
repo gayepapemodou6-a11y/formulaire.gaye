@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        section {
+            width: 50%;
+            border: 1px solid;
+            margin-left: 25%;
+            border-radius:5px;
+        }
+
+        h4 {
+            text-align: center;
+            padding: 20px;
+            background-color: lightgrey;
+        }
+
+        #infos {
+            padding-right: 10px;
+            padding: 20px;
+            background-color: rgb(119, 151, 221);
+            color: rgb(55, 55, 199);
+            border-radius: 5px;
+            margin: 1px 5px 0 5px;
+        }
+
+        input {
+            width: 90%;
+            margin: 3%;
+            padding: 10px;
+        }
+
+        .btn {
+            margin-left: 79%;
+
+        }
+
+         button {
+            padding: 10px;
+            color: rgb(240, 237, 237);
+            border-radius: 5px;
+        }
+        .mp{
+            background-color: orange;
+            border-color: orange;
+        }
+        .vr{
+            background-color: blue;
+            border-color:blue;
+        }
+        .btn button{
+            background-color: rgb(107, 107, 224);
+            border-color: rgb(107, 107, 224);
+        }
+        form{
+           padding: 30px;
+           margin: 0 0 0 12%;
+        }
+        .liens{
+            background-color: rgb(214, 212, 212);
+            padding: 12px;
+        }
+        .c{
+            background-color:green; 
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <h4>Espace etudiant</h4>
+        <div id="infos">
+            Veuillez renseigner le nom d`utilisateur
+        </div>
+        <form>
+            <div>
+                <input type="text" name="nom" placeholder="Nom d`utilisateur">
+            </div>
+            <div>
+                <input type="password" name="Mp" placeholder="Mot de passe">
+            </div>
+            <div class="btn">
+                <button>Se connecter</button>
+            </div>
+        </form>
+        <div class="liens">
+            <button class="mp">Mot De passe oublie ?</button>
+            <button class="vr">Verifier autorisation ?</button>
+           <button class="c"> <a href="compte.html">Creer un compte</a> </button>
+        </div>
+    </section>
+</body>
+
+</html>
